@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter;
+    color: #272D38;
+}
+
+.btn {
+    width: 167px;
+    height: 48px;
+    line-height: 27.5px;
+    border-radius: 8px;
+    background: #8EADD5;
+}
+
+header {
+    nav {
+        padding: 46px 188px 0px;
+        ul {
+            gap: 44px;
+            a {
+            color: #272D38;
+            }
+        }
+    }
+
+    .hero {
+        padding: 97px 188px 157px;
+    }
+}
+
+main {
+    .Companies {
+        padding: 0px 263px;
+        .oll-Companies {
+        background: #F6F6F6;
+        border-radius: 8px;
+        height: 86px;
+        }
+    }
+
+    .Branding {
+        padding: 136px 188px;
+    }
+
+    .Custome {
+        padding: 0px 188px;
+    }
+
+    .Branding ,.Custome {
+        .content {
+            max-width: 435px;
+        }
+    }
+
+    .Contact {
+        margin: 136px 188px;
+        background: #F6F6F6;
+        border-radius: 20px;
+        .content {
+            max-width: 361px;
+        }
+    }
+}
+
+footer {
+    background: #F6F6F6;
+    .oll-footer {
+        padding: 105px 183px 110px;
+        ul {
+            a {
+            color: #272D38;
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 992px){
+    header {
+        nav {
+            padding: 48px 24px 0px;
+        }
+
+        .hero {
+            padding: 95px 25px 120px;
+            img {
+                width: 100%; height: 358px;
+            }
+        }
+    }
+
+    main {
+    .Companies {
+        padding: 0px 24px;
+        .oll-Companies {
+            :nth-child(1){width:70px;height: 24px;}
+            :nth-child(2){width:60px;height: 24px;}
+            :nth-child(3){width:80px;height: 24px;}
+            :nth-child(4){width:50px;height: 24px;}
+        }
+    }
+
+    .Branding {
+        padding: 88px 24px 120px;
+        .img {
+            order: 2;
+        }
+    }
+
+    .Custome {
+        padding: 0px 24px;
+    }
+
+    .Branding ,.Custome {
+        .img {
+            padding: 2px;
+            width: 100%; height: 384px;
+        }
+    }
+
+    .Contact {
+        margin: 120px 25px 128px;
+        .content {
+            padding: 56px 35px;
+        }
+    }
+    }
+
+    footer {
+    .oll-footer {
+        padding: 105px 119px 92px;
+        gap: 72px;
+    }
+    }
+}
